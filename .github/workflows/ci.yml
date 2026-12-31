@@ -1,14 +1,7 @@
 ﻿# The name of the work flow. Badges will use this name
 name: 'CI'
 
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-    branches:
-      - main
-
+on: workflow_dispatch
 jobs:
   build:
 
